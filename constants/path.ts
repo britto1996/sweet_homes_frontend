@@ -11,5 +11,6 @@ export const PATHS = {
   wishlist: "/wishlist",
   sellerProperties: "/seller/properties",
   sellerPropertyCreate: "/seller/properties/create",
+  privacyPolicy: "/privacy-policy",
   property: (id: string) => `/properties/${id}`,
 } as const;

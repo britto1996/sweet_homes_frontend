@@ -400,27 +400,6 @@ export default function Home() {
           </section>
         </Reveal>
       </main>
-
-      {/* Footer */}
-      <footer className="border-t border-base-200 bg-base-100">
-        <div className="mx-auto flex w-full max-w-6xl flex-col gap-4 px-4 py-10 md:flex-row md:items-center md:justify-between">
-          <div className="text-sm opacity-70">
-            © {new Date().getFullYear()} {t("brand.name")}.{" "}
-            {t("footer.copyright")}
-          </div>
-          <div className="flex flex-wrap gap-4 text-sm">
-            <a className="link-hover opacity-70" href="#features">
-              {t("nav.features")}
-            </a>
-            <a className="link-hover opacity-70" href="#listings">
-              {t("nav.listings")}
-            </a>
-            <a className="link-hover opacity-70" href="#testimonials">
-              {t("nav.reviews")}
-            </a>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }
