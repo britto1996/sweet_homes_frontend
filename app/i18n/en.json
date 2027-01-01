@@ -52,7 +52,7 @@
     }
   },
   "actions": {
-    "login": "Log in",
+    "login": "Continue",
     "logout": "Log out",
     "getStarted": "Get started",
     "createAccount": "Create account",
@@ -71,7 +71,7 @@
   "auth": {
     "account": "Account",
     "signedInAs": "Signed in as",
-    "loginTitle": "Log in",
+    "loginTitle": "Log in or sign up",
     "loginSubtitle": "Use your email and password to continue.",
     "registerTitle": "Sign Up",
     "registerSubtitle": "Create your account to get started.",

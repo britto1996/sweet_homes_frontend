@@ -8,6 +8,7 @@ import { AuthProvider } from "./components/Auth/AuthProvider";
 import { ToastProvider } from "./components/UI/Toast";
 import Header from "./components/Header";
 import { SellerPropertiesProvider } from "./components/Seller/SellerPropertiesProvider";
+import Footer from "./components/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -42,6 +43,7 @@ export default function RootLayout({
                   <SellerPropertiesProvider>
                     <Header />
                     {children}
+                    <Footer footerContent="© 2027 SweetHomes. All rights reserved." />
                   </SellerPropertiesProvider>
                 </WishlistProvider>
               </CartProvider>
